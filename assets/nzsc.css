@@ -1,0 +1,10 @@
+.nzsc-h { margin: 1.2em 0 .2em; }
+.nzsc-list { margin: .4em 0 0; }
+.nzsc-item { border-top: 1px solid #e2e4e7; padding: .5em 0; margin: 0; }
+.nzsc-word { word-break: break-word; }
+.nzsc-count { color: #646970; }
+.nzsc-note { color: #646970; font-size: 12px; margin-top: .2em; }
+.nzsc-acts { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: .35em; }
+.nzsc-ok { color: #00a32a; font-weight: 600; }
+.nzsc-table { margin-bottom: 2em; }
+.nzsc-table td:nth-child(4) { max-width: 40em; }
